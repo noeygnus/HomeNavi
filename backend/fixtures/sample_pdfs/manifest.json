@@ -1,0 +1,122 @@
+[
+  {
+    "file_name": "lh_detail_page.html",
+    "kind": "include",
+    "fixture_type": "lh_detail_snapshot",
+    "source": "LH apply detail page snapshot",
+    "purpose": "Verify official PDF candidate discovery and ordering."
+  },
+  {
+    "file_name": "public_sale_notice_611.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF",
+    "purpose": "Verify standard public-sale option and payment schedule extraction."
+  },
+  {
+    "file_name": "private_public_sale_wangsuk_atera_a1_20260430.pdf",
+    "kind": "include",
+    "ownership_type": "private_participation_public_sale",
+    "source": "LH official notice PDF, fileid 66682424",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66682424",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061080&uppAisTpCd=05",
+    "purpose": "Verify private-participation public-sale extraction on a recent ownership notice."
+  },
+  {
+    "file_name": "newlywed_public_sale_siheung_hajung_a1_20260430.pdf",
+    "kind": "include",
+    "ownership_type": "newlywed_public_sale",
+    "source": "LH official notice PDF, fileid 66671402",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66671402",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000061078&uppAisTpCd=39",
+    "purpose": "Verify newlywed public-sale option and payment schedule extraction."
+  },
+  {
+    "file_name": "newlywed_public_sale_incheon_gyeyang_a9_20260430.pdf",
+    "kind": "include",
+    "ownership_type": "newlywed_public_sale",
+    "source": "LH official notice PDF, fileid 66682088",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66682088",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000061083&uppAisTpCd=39",
+    "purpose": "Verify another newlywed public-sale notice with a different table layout."
+  },
+  {
+    "file_name": "public_sale_namyangju_wangsuk2_a3_corrected_20260430.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF, fileid 66758428",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66758428",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061086&uppAisTpCd=05",
+    "purpose": "Verify corrected standard public-sale notices with multiple ownership options."
+  },
+  {
+    "file_name": "private_public_sale_wangsuk_prugio_b2_20250729.pdf",
+    "kind": "include",
+    "ownership_type": "private_participation_public_sale",
+    "source": "LH official notice PDF, fileid 62857739",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=62857739",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000060928&uppAisTpCd=05",
+    "purpose": "Verify private-participation public-sale extraction when rows start with detailed area codes before the unit type."
+  },
+  {
+    "file_name": "newlywed_public_sale_namyangju_jinjeop2_a3_20251230.pdf",
+    "kind": "include",
+    "ownership_type": "newlywed_public_sale",
+    "source": "LH official notice PDF, fileid 65033986",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=65033986",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000061028&uppAisTpCd=39",
+    "purpose": "Verify a directly downloaded public LH newlywed public-sale notice from a live official detail page."
+  },
+  {
+    "file_name": "public_sale_cheongju_jibuk_b1_remaining_20260430.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF, fileid 66662881",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66662881",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061079&uppAisTpCd=05",
+    "purpose": "Verify remaining-unit public-sale notices where payment schedules may omit middle payments."
+  },
+  {
+    "file_name": "newlywed_private_public_sale_wirye_xi_resupply_20240118.pdf",
+    "kind": "include",
+    "ownership_type": "newlywed_public_sale",
+    "source": "LH official notice PDF, fileid 57854139",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=57854139",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000060671&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
+    "purpose": "Verify a private-participation newlywed public-sale resupply notice."
+  },
+  {
+    "file_name": "public_sale_ulsan_down2_a10_20251230.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF, fileid 65027993",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=65027993",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061039&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+    "purpose": "Verify loan and minus-option extraction on a standard public-sale notice."
+  },
+  {
+    "file_name": "public_sale_incheon_yeongjong_a24_remaining_20260330.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF, fileid 66224483",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66224483",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061064&uppAisTpCd=05",
+    "purpose": "Verify remaining-unit public-sale notices with multiple middle-payment rounds and loan columns."
+  },
+  {
+    "file_name": "public_sale_daejeon_daedong2_1_remaining_20260403.pdf",
+    "kind": "include",
+    "ownership_type": "public_sale",
+    "source": "LH official notice PDF, fileid 66303571",
+    "source_url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=66303571",
+    "official_page": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061069&uppAisTpCd=05",
+    "purpose": "Verify large residual-sale tables with basic and general-supply option groups."
+  },
+  {
+    "file_name": "rent_notice_506.pdf",
+    "kind": "exclude",
+    "ownership_type": "excluded",
+    "source": "LH official notice PDF",
+    "purpose": "Reference fixture for happy-house rental notices outside the MVP scope."
+  }
+]
